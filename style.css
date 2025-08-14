@@ -1,0 +1,16 @@
+body {
+  margin: 0;
+  background: #00090d;
+  color: white;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+#canvas-container {
+  width: 100vw;
+  height: 90vh;
+  overflow: hidden;
+}
+canvas {
+  display: block;
+}
